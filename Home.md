@@ -3,7 +3,11 @@
 This project is meant as a demo application for review by potential clients.
 
 
-It features the following techniques:
+It uses the following techniques:
 
 * Bootstrap 3 based responsive design
-* Two 
+* AngularJS single page application
+* Symfony2 PHP backend
+** test
+* MongoDB for storing snapshots
+* Docker 
