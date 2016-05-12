@@ -8,7 +8,7 @@ VoxelPrinter is a small fun app that allows you to build a 3d model, just like a
 
 Try it out and if you create something beautiful save a snapshot for others to admire:
 
-http://voxelprinter-654e5030-1.b2da4299.cont.dockerapp.io/
+http://146.185.151.18/
 
 ## Technology
 These techniques were used to build this application:
