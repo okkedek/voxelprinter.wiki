@@ -20,3 +20,9 @@ These techniques were used to build this application:
 * MongoDB for storing _creation snapshots_
 * Docker based autodeploys via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
 * External [stlviewer](http://www.viewstl.com/)
+
+
+## Code review
+An automated code review can be found here:
+
+https://scrutinizer-ci.com/g/okkedek/voxelprinter/
