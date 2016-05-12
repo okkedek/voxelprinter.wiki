@@ -3,7 +3,10 @@
 ## Purpose
 This project is meant as a demo application for review by potential clients.
 
+## Description
 
+The application can be tested here:
+http://voxelprinter-654e5030-1.b2da4299.cont.dockerapp.io/
 
 It uses the following techniques:
 
