@@ -20,6 +20,7 @@ These techniques were used to build this application:
 * MongoDB for storing _creation snapshots_
 * Assetic asset management
 * Composer: PHP dependencies 
+* PHPUnit
 * Docker based autodeploys via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
 * External [stlviewer](http://www.viewstl.com/)
 
