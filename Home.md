@@ -9,6 +9,6 @@ It uses the following techniques:
 * AngularJS single page application
 * Symfony2 PHP backend
 * Doctrine ODM (object document mapper)
-* MongoDB for storing creation snapshots
+* MongoDB for storing > creation snapshots
 * Docker based autodeploys via Dockercloud and Digitalocean.
 * External stlviewer 
