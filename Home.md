@@ -16,11 +16,14 @@ These techniques were used to build this application:
 * Bootstrap 3 responsive design
 * AngularJS single page application: views, controllers, services, directives
 * Symfony2 PHP backend
-* PHP MVC architecture, DDD concepts (active domain model, repository pattern)
+* PHP MVC architecture
+* PHP multilayer architecture: presentation, domain model, persistance
+* PHP DDD concepts: active domain model, repository pattern
+* Twig templates
 * Doctrine ODM (object document mapper)
 * MongoDB for storing _creation snapshots_
 * Assetic asset management
-* Composer: PHP dependencies 
+* Composer for PHP dependencies 
 * PHPUnit tests
 * Docker based autodeploys via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
 * External [stlviewer](http://www.viewstl.com/)
