@@ -6,7 +6,7 @@ This project is meant as a demo application for review by potential clients.
 ## Description
 VoxelPrinter is a small fun app that allows you to build a 3d model, just like a 3d printer would do it: voxel by voxel, layer by layer, with no possibility to go back and repair any errors. 
 
-Try it out and if you create something beautiful save a snapshot for others to admire:
+Please try it out and if you create something beautiful you may want to save a snapshot for others to admire:
 
 http://146.185.151.18/
 
