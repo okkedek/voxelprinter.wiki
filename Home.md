@@ -33,7 +33,7 @@ These techniques were used to build this application:
 ## Code review
 If you wish to review to review the code for this project you can
 clone the repository:  
-`git clone https://github.com/okkedek/voxelprinter`
+`git clone git://github.com/okkedek/voxelprinter.git`
 
 or browse it here:  
 https://github.com/okkedek/voxelprinter
