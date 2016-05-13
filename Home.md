@@ -11,7 +11,7 @@ Please try it out and if you create something beautiful you may want to save a s
 http://146.185.151.18/
 
 ## Technology
-These techniques were used to build this application:
+I used the following techniques to build this application:
 
 * Bootstrap 3 responsive design
 * AngularJS single page application: views, controllers, services, directives
