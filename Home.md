@@ -31,7 +31,7 @@ These techniques were used to build this application:
 
 
 ## Code review
-If you wish to review to review the code for this project you can
+If you wish to review the code for this project you can
 clone the repository:  
 `git clone git://github.com/okkedek/voxelprinter.git`
 
