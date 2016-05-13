@@ -10,7 +10,7 @@ Please try it out and if you create something beautiful you may want to save a s
 
 http://146.185.151.18/
 
-Or run it on your own server using docker:
+Or run it on your own server using docker:  
 `sudo docker run -it -p 80:8000 --volume=/data/mongo-vp:/var/lib/mongodb ihelp/voxelprinter:master`  
 And browse to: http://localhost/
 
