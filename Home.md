@@ -19,10 +19,11 @@ These techniques were used to build this application:
 * PHP MVC architecture
 * PHP multilayer architecture: presentation, domain model, persistance
 * PHP DDD concepts: active domain model, repository pattern
-* Twig templates
 * Doctrine ODM (object document mapper)
 * MongoDB for storing _creation snapshots_
 * Assetic asset management
+* Twig templates
+* Font Awesome vector icons
 * Composer for PHP dependencies 
 * PHPUnit tests
 * Docker based autodeploys via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
