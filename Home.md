@@ -32,7 +32,7 @@ These techniques were used to build this application:
 
 ## Code review
 If you wish to review to review the code for this project you can
-clone the repository:
+clone the repository:  
 `git clone https://github.com/okkedek/voxelprinter`
 
 or browse it here:  
