@@ -31,8 +31,13 @@ These techniques were used to build this application:
 
 
 ## Code review
-Clone this repository or browse here:  
+If you wish to review to review the code for this project you can
+clone the repository:
+> git clone https://github.com/okkedek/voxelprinter
+
+or browse it here:  
 https://github.com/okkedek/voxelprinter
+
 
 An automated code review can be found here:  
 https://scrutinizer-ci.com/g/okkedek/voxelprinter/
