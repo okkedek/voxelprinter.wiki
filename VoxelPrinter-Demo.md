@@ -29,7 +29,7 @@ I used the following techniques to build this application:
 * Font Awesome vector icons
 * Composer for PHP dependencies 
 * PHPUnit tests
-* Docker based autodeploys via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
+* Docker managed autodeployment via [Docker Cloud](https://cloud.docker.com/) and [Digital Ocean](https://www.digitalocean.com/).
 * External [stlviewer](http://www.viewstl.com/)
 
 
