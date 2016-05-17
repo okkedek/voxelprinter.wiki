@@ -23,7 +23,7 @@ I used the following techniques to build this application:
 * PHP multilayer architecture: presentation, domain model, persistance
 * PHP DDD concepts: active domain model, repository pattern
 * Doctrine ODM (object document mapper)
-* MongoDB for storing _creation snapshots_
+* MongoDB
 * Assetic asset management
 * Twig templates
 * Font Awesome vector icons
