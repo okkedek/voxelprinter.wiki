@@ -2,9 +2,9 @@
 This project is meant as a demo application for review by potential clients.
 
 ## Description
-VoxelPrinter is a small fun app that allows you to build a 3d model, just like a 3d printer would do it: voxel by voxel, layer by layer, with no possibility to go back and repair any errors. 
+VoxelPrinter is a small fun app that allows you to build a 3d model, just like a 3d printer would do it: voxel by voxel, layer by layer, without the possibility to go back and repair any errors. 
 
-Please try it out and if you create something beautiful you may want to save a snapshot for others to admire:
+Please try it out and if you create something nice save a snapshot for others to admire:
 
 http://146.185.151.18/
 
@@ -20,9 +20,9 @@ I used the following techniques to build this application:
 * AngularJS single page application: views, controllers, services, directives
 * Symfony2 PHP backend
 * PHP MVC architecture
-* PHP multilayer architecture: presentation, domain model, persistance
-* PHP DDD concepts: active domain model, repository pattern
-* Doctrine ODM (object document mapper)
+* multilayer architecture: presentation, domain model, persistance
+* DDD concepts: active domain model, repository pattern
+* Doctrine ODM
 * MongoDB
 * Assetic asset management
 * Twig templates
